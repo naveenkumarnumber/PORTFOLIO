@@ -16,12 +16,6 @@ A modern, responsive single-page developer portfolio built with HTML, Tailwind C
 - Education Timeline — JNTUH and JNV Mahabubnagar
 - Contact — email, phone, LinkedIn, GitHub, spoken languages
 
-## Tech Stack
-- HTML5
-- Tailwind CSS (CDN)
-- Vanilla JavaScript
-- Font Awesome (icons)
-- Inter + JetBrains Mono fonts
 
 ## Deployment
 Deployed on Render as a static site from this repository. Auto-deploys on every push to `main`.
